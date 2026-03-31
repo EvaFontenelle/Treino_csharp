@@ -1,0 +1,17 @@
+C:\Users\1089776\Documents\GitHub\Treino_csharp\Treino_csharp\bin\Debug\net9.0-windows\Treino_csharp.exe
+C:\Users\1089776\Documents\GitHub\Treino_csharp\Treino_csharp\bin\Debug\net9.0-windows\Treino_csharp.deps.json
+C:\Users\1089776\Documents\GitHub\Treino_csharp\Treino_csharp\bin\Debug\net9.0-windows\Treino_csharp.runtimeconfig.json
+C:\Users\1089776\Documents\GitHub\Treino_csharp\Treino_csharp\bin\Debug\net9.0-windows\Treino_csharp.dll
+C:\Users\1089776\Documents\GitHub\Treino_csharp\Treino_csharp\bin\Debug\net9.0-windows\Treino_csharp.pdb
+C:\Users\1089776\Documents\GitHub\Treino_csharp\Treino_csharp\obj\Debug\net9.0-windows\Treino_csharp.FrmMenu.resources
+C:\Users\1089776\Documents\GitHub\Treino_csharp\Treino_csharp\obj\Debug\net9.0-windows\Treino_csharp.Properties.Resources.resources
+C:\Users\1089776\Documents\GitHub\Treino_csharp\Treino_csharp\obj\Debug\net9.0-windows\Treino_csharp.csproj.GenerateResource.cache
+C:\Users\1089776\Documents\GitHub\Treino_csharp\Treino_csharp\obj\Debug\net9.0-windows\Treino_csharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1089776\Documents\GitHub\Treino_csharp\Treino_csharp\obj\Debug\net9.0-windows\Treino_csharp.AssemblyInfoInputs.cache
+C:\Users\1089776\Documents\GitHub\Treino_csharp\Treino_csharp\obj\Debug\net9.0-windows\Treino_csharp.AssemblyInfo.cs
+C:\Users\1089776\Documents\GitHub\Treino_csharp\Treino_csharp\obj\Debug\net9.0-windows\Treino_csharp.csproj.CoreCompileInputs.cache
+C:\Users\1089776\Documents\GitHub\Treino_csharp\Treino_csharp\obj\Debug\net9.0-windows\Treino_csharp.dll
+C:\Users\1089776\Documents\GitHub\Treino_csharp\Treino_csharp\obj\Debug\net9.0-windows\refint\Treino_csharp.dll
+C:\Users\1089776\Documents\GitHub\Treino_csharp\Treino_csharp\obj\Debug\net9.0-windows\Treino_csharp.pdb
+C:\Users\1089776\Documents\GitHub\Treino_csharp\Treino_csharp\obj\Debug\net9.0-windows\Treino_csharp.genruntimeconfig.cache
+C:\Users\1089776\Documents\GitHub\Treino_csharp\Treino_csharp\obj\Debug\net9.0-windows\ref\Treino_csharp.dll
